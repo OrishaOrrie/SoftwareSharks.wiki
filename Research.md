@@ -8,6 +8,7 @@ I don't know how markdown works.
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
+* https://www.kaggle.com/datasets?sortBy=relevance&group=featured&search=image
 ## MOBILE
 *
 
