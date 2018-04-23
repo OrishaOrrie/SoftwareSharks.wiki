@@ -1,0 +1,18 @@
+I don't know how markdown works.
+
+# RESEARCH
+
+## IMAGE RECOGNITION
+* Setting up a Keras Deep Learning Framework Model: https://hackernoon.com/gentle-guide-to-setup-keras-deep-learning-framework-and-build-a-travel-recommendation-engine-part-88d2ed4274d9
+* 
+
+## MOBILE
+*
+
+## WEB APP
+*
+
+## DESIGN
+* CSS Positioning Guide: https://medium.com/@jacobgreenaway12/taming-the-css-beast-master-positioning-5882bad14458
+* Flex Layout Responsive API: https://github.com/angular/flex-layout/wiki/Responsive-API
+* Material AngularJS Layout: https://material.angularjs.org/latest/layout/options
