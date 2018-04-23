@@ -2,6 +2,9 @@ I don't know how markdown works.
 
 # RESEARCH
 
+## GENERAL
+* Git Crash Course: https://www.atlassian.com/git/tutorials/syncing
+
 ## IMAGE RECOGNITION
 * Setting up a Keras Deep Learning Framework Model: https://hackernoon.com/gentle-guide-to-setup-keras-deep-learning-framework-and-build-a-travel-recommendation-engine-part-88d2ed4274d9
 * Tutorial object detection algorithm: https://blog.algorithmia.com/deep-dive-into-object-detection-with-open-images-using-tensorflow/
