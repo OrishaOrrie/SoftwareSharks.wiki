@@ -7,6 +7,7 @@ I don't know how markdown works.
 * Tutorial object detection algorithm: https://blog.algorithmia.com/deep-dive-into-object-detection-with-open-images-using-tensorflow/
 ### DATA SETS
 * https://github.com/openimages/dataset
+* http://deeplearning.net/datasets/
 ## MOBILE
 *
 
