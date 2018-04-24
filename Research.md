@@ -12,6 +12,8 @@ I don't know how markdown works.
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
 * https://www.kaggle.com/datasets?sortBy=relevance&group=featured&search=image
+### PYTHON
+* Convert Images to CSV files: https://stackoverflow.com/questions/49070242/converting-images-to-csv-file-in-python
 ## MOBILE
 *
 
