@@ -8,7 +8,7 @@ I don't know how markdown works.
 ## IMAGE RECOGNITION
 * Setting up a Keras Deep Learning Framework Model: https://hackernoon.com/gentle-guide-to-setup-keras-deep-learning-framework-and-build-a-travel-recommendation-engine-part-88d2ed4274d9
 * Tutorial object detection algorithm: https://blog.algorithmia.com/deep-dive-into-object-detection-with-open-images-using-tensorflow/
-* How neural networks in context to image recognition: https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721
+* How neural networks work in context to image recognition: https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
