@@ -10,6 +10,7 @@ I don't know how markdown works.
 * Tutorial object detection algorithm: https://blog.algorithmia.com/deep-dive-into-object-detection-with-open-images-using-tensorflow/
 * How neural networks work in context to image recognition: https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721
 * CNNs for Image Generation: A Paper: https://cs231n.github.io/convolutional-networks/
+* Transfer Learning: https://towardsdatascience.com/dog-breed-classification-hands-on-approach-b5e4f88c333e
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
