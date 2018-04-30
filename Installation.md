@@ -3,12 +3,13 @@
 
 Windows 7 or Newer
 
-Nvidia CUDA compatible with [SOFTWARE]
+Nvidia CUDA compatible with [SOFTWARE] >> HERE
 
 NodeJS v8.11.1+ (untested) >> [HERE](https://nodejs.org/en/)
 
 Node Packet Manager v5.5.1+ (bundled with NodeJS)
 
+Python [VERSION] >> HERE
 
 ## Steps
 
