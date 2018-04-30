@@ -3,7 +3,7 @@
 
 Windows 7 or Newer
 
-Nvidia cudNN v7.0 compatible with Nvidia CUDA v9.0 for Windows x64
+[Nvidia cudNN v7.0 compatible with Nvidia CUDA v9.0 for Windows x64](https://www.tensorflow.org/install/install_windows)
 
 NodeJS v8.11.1+ (untested) >> [HERE](https://nodejs.org/en/)
 
