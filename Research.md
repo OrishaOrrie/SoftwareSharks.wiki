@@ -1,5 +1,3 @@
-I don't know how markdown works.
-
 # RESEARCH
 
 ## GENERAL
