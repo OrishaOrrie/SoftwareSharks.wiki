@@ -11,6 +11,8 @@ I don't know how markdown works.
 * How neural networks work in context to image recognition: https://medium.com/@ageitgey/machine-learning-is-fun-part-3-deep-learning-and-convolutional-neural-networks-f40359318721
 * CNNs for Image Generation: A Paper: https://cs231n.github.io/convolutional-networks/
 * Transfer Learning: https://towardsdatascience.com/dog-breed-classification-hands-on-approach-b5e4f88c333e
+* More Transfer Learning: https://deeplearningsandbox.com/how-to-use-transfer-learning-and-fine-tuning-in-keras-and-tensorflow-to-build-an-image-recognition-94b0b02444f2
+* Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
