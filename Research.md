@@ -20,7 +20,7 @@
 * Convert Images to CSV files: https://stackoverflow.com/questions/49070242/converting-images-to-csv-file-in-python
 * ANN Visualizer: https://github.com/Prodicode/ann-visualizer
 ## MOBILE
-*
+* Android Developer Guide: https://developer.android.com/guide/
 
 ## WEB APP
 *
