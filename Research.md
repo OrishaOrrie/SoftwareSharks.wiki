@@ -11,19 +11,25 @@
 * Transfer Learning: https://towardsdatascience.com/dog-breed-classification-hands-on-approach-b5e4f88c333e
 * More Transfer Learning: https://deeplearningsandbox.com/how-to-use-transfer-learning-and-fine-tuning-in-keras-and-tensorflow-to-build-an-image-recognition-94b0b02444f2
 * Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
+
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
 * https://www.kaggle.com/datasets?sortBy=relevance&group=featured&search=image
 * http://imagenet.stanford.edu/index
+
 ### PYTHON
 * Convert Images to CSV files: https://stackoverflow.com/questions/49070242/converting-images-to-csv-file-in-python
 * ANN Visualizer: https://github.com/Prodicode/ann-visualizer
+
 ## MOBILE
 * Android Developer Guide: https://developer.android.com/guide/
 
-## WEB APP
-*
+## TESTING
+* For Angular: https://angular.io/guide/testing
+* For Android Studio: https://developer.android.com/training/testing/
+* For NodeJS: https://hackernoon.com/a-crash-course-on-testing-with-node-js-6c7428d3da02
+** https://mochajs.org/#installation
 
 ## DESIGN
 * CSS Positioning Guide: https://medium.com/@jacobgreenaway12/taming-the-css-beast-master-positioning-5882bad14458
