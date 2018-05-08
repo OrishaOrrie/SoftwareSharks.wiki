@@ -27,9 +27,10 @@
 
 ## TESTING
 * For Angular: https://angular.io/guide/testing
+* Jasmine and Karma for Angular: https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/
 * For Android Studio: https://developer.android.com/training/testing/
 * For NodeJS: https://hackernoon.com/a-crash-course-on-testing-with-node-js-6c7428d3da02
-** https://mochajs.org/#installation
+* NodeJS: https://mochajs.org/#installation
 
 ## DESIGN
 * CSS Positioning Guide: https://medium.com/@jacobgreenaway12/taming-the-css-beast-master-positioning-5882bad14458
