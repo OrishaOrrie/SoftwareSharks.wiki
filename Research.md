@@ -13,6 +13,16 @@
 * More Transfer Learning: https://deeplearningsandbox.com/how-to-use-transfer-learning-and-fine-tuning-in-keras-and-tensorflow-to-build-an-image-recognition-94b0b02444f2
 * Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
 
+### DATA SETS
+* https://github.com/openimages/dataset
+* http://deeplearning.net/datasets/
+* https://www.kaggle.com/datasets?sortBy=relevance&group=featured&search=image
+* http://imagenet.stanford.edu/index
+
+### PYTHON
+* Convert Images to CSV files: https://stackoverflow.com/questions/49070242/converting-images-to-csv-file-in-python
+* ANN Visualizer: https://github.com/Prodicode/ann-visualizer
+
 ## SELECTING A CNN DESIGN
 Summary of article at: https://hackernoon.com/a-comprehensive-design-guide-for-image-classification-cnns-46091260fb92 
 
@@ -35,16 +45,6 @@ The best training optimizer is usually SGD, but it is recommended to follow the 
 Class balancing is ensuring that there isn't a large gap between two or more classes. This is done by using data augmentation, higher weights, and repeating training examples that are in the minority class, and under-sampling examples in the majority class.
 
 When using Transfer Learning, a choice needs to be made regarding which network layers you will keep and which you will retrain. The more similar your data is to the data that the network was trained on (usually ImageNet), the less layers you should be re-training [In our case, our images are similar].
-
-### DATA SETS
-* https://github.com/openimages/dataset
-* http://deeplearning.net/datasets/
-* https://www.kaggle.com/datasets?sortBy=relevance&group=featured&search=image
-* http://imagenet.stanford.edu/index
-
-### PYTHON
-* Convert Images to CSV files: https://stackoverflow.com/questions/49070242/converting-images-to-csv-file-in-python
-* ANN Visualizer: https://github.com/Prodicode/ann-visualizer
 
 ## MOBILE
 * Android Developer Guide: https://developer.android.com/guide/
