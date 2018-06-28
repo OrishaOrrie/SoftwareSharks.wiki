@@ -13,6 +13,18 @@
 * More Transfer Learning: https://deeplearningsandbox.com/how-to-use-transfer-learning-and-fine-tuning-in-keras-and-tensorflow-to-build-an-image-recognition-94b0b02444f2
 * Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
 
+## SELECTING A CNN DESIGN
+Summary of article at: https://hackernoon.com/a-comprehensive-design-guide-for-image-classification-cnns-46091260fb92
+Three main metrics to optimize when selecting a CNN for image classification - accuracy, speed, and memory consumption. All available networks (e.g. AlexNet and Inception) come with their own tradeoffs. These networks may also be modified by pruning, adding more layers, or using different network training techniques.
+It is recommended to use either Inception or ResNet style designs, as they are newer than the other networks and offer a relaxed tradeoff between speed and accuracy. ResNet for accuracy and Inception for speed.
+Adding more layers will usually increase accuracy at the expense of speed and memory. Also consider the law of diminishing returns.
+The recommended activation function to use is ReLU.
+The recommended kernel size is 3x3.
+It is almost imperative to use data augmentation, as it almost guarantees better accuracy and free extra data. The type of data augmentation depends on the application. E.g. It makes no sense to have upside down trees and roads for a self-driving car application.
+The best training optimizer is usually SGD, but it is recommended to follow the same 'style' as the activation function.
+Class balancing is ensuring that there isn't a large gap between two or more classes. This is done by using data augmentation, higher weights, and repeating training examples that are in the minority class, and under-sampling examples in the majority class.
+When using Transfer Learning, a choice needs to be made regarding which network layers you will keep and which you will retrain. The more similar your data is to the data that the network was trained on (usually ImageNet), the less layers you should be re-training [In our case, our images are similar].
+
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
