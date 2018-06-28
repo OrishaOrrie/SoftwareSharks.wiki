@@ -14,7 +14,8 @@
 * Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
 
 ## SELECTING A CNN DESIGN
-Summary of article at: https://hackernoon.com/a-comprehensive-design-guide-for-image-classification-cnns-46091260fb92
+Summary of article at: https://hackernoon.com/a-comprehensive-design-guide-for-image-classification-cnns-46091260fb92 
+
 Three main metrics to optimize when selecting a CNN for image classification - accuracy, speed, and memory consumption. All available networks (e.g. AlexNet and Inception) come with their own tradeoffs. These networks may also be modified by pruning, adding more layers, or using different network training techniques.
 It is recommended to use either Inception or ResNet style designs, as they are newer than the other networks and offer a relaxed tradeoff between speed and accuracy. ResNet for accuracy and Inception for speed.
 Adding more layers will usually increase accuracy at the expense of speed and memory. Also consider the law of diminishing returns.
