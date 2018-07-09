@@ -50,7 +50,7 @@ When using Transfer Learning, a choice needs to be made regarding which network 
 * Android Developer Guide: https://developer.android.com/guide/
 
 ## TESTING
-* For Angular: https://angular.io/guide/testing
+* For Angular: https://angular.io/guide/testing , https://codecraft.tv/courses/angular/unit-testing/overview/
 * Jasmine and Karma for Angular: https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/
 * For Android Studio: https://developer.android.com/training/testing/
 * For NodeJS: https://hackernoon.com/a-crash-course-on-testing-with-node-js-6c7428d3da02
