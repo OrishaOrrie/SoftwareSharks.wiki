@@ -12,7 +12,8 @@
 * Transfer Learning: https://towardsdatascience.com/dog-breed-classification-hands-on-approach-b5e4f88c333e
 * More Transfer Learning: https://deeplearningsandbox.com/how-to-use-transfer-learning-and-fine-tuning-in-keras-and-tensorflow-to-build-an-image-recognition-94b0b02444f2
 * Image Pre-processing: https://becominghuman.ai/image-data-pre-processing-for-neural-networks-498289068258
-
+* Selecting Optimizers: https://medium.freecodecamp.org/how-to-pick-the-best-learning-rate-for-your-machine-learning-project-9c28865039a8
+* Adam: A method for stochastic optimization: https://arxiv.org/abs/1412.6980v8
 ### DATA SETS
 * https://github.com/openimages/dataset
 * http://deeplearning.net/datasets/
